@@ -7,7 +7,7 @@
 *Un agent IA qui pilote un bras robotique SO-101 à partir d'une simple phrase :<br>il observe, planifie, agit, vérifie son travail… et demande quand il a un doute.*
 
 [![Démo en ligne](https://img.shields.io/badge/▶_Démo-en_ligne-2ea44f?style=for-the-badge)](http://146.59.131.64:8100/)
-[![Vidéo](https://img.shields.io/badge/🎬_Vidéo-2_min_45-e34c26?style=for-the-badge)](ClawBot_Demo.mp4)
+[![Vidéo](https://img.shields.io/badge/🎬_Vidéo-1_min_43-e34c26?style=for-the-badge)](ClawBot_Demo_Range_tout.mp4)
 [![Doc technique](https://img.shields.io/badge/📘_Doc-technique-1f6feb?style=for-the-badge)](code/clawbot/README.md)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
